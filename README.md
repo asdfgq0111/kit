@@ -21,3 +21,12 @@
 ## Рабочий цикл (повторяйте для каждой задачи)
 issue → Create new branch → код → Commit (✓) → Publish Branch →
 PR на GitHub → ревью → Merge pull request → Sync Changes на main.
+## Примеры вызова функций
+
+```python
+from hello import greet, goodbye, count_characters
+
+print(greet("Мир"))
+print(goodbye("Мир"))
+print(count_characters("Git и GitHub"))
+```
