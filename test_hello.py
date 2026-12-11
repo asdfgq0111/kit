@@ -23,6 +23,9 @@ class TestHello(unittest.TestCase):
         self.assertEqual(count_characters(""), 0)
         self.assertEqual(count_characters("Git и GitHub"), 12)
 
+def test_count_characters_with_spaces(self):
+    self.assertEqual(count_characters("a b"), 3)    
+
 
 if __name__ == "__main__":
     unittest.main()
