@@ -8,7 +8,7 @@
 
 def greet(name: str) -> str:
     """Возвращает приветствие для переданного имени."""
-    return f"Привет, {name}!"
+    return f"Привет, {name}! Добро пожаловать в Git."
 
 
 def goodbye(name: str = "друг") -> str:
