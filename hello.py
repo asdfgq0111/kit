@@ -1,8 +1,8 @@
 """Модуль с приветствиями для курса «Git + GitHub в VS Code».
 
 История файла повторяет модули курса:
-модуль 2 — print("Hello, Git!"), модуль 3 — greet(),
-модуль 4 — goodbye(), модуль 6 — count_characters().
+модуль 2 – print("Hello, Git!"), модуль 3 – greet(),
+модуль 4 – goodbye(), модуль 6 – count_characters().
 """
 
 
@@ -21,8 +21,13 @@ def count_characters(text: str) -> int:
     return len(text)
 
 
+def welcome(name: str) -> str:
+    """Новое приветствие для ветки feature/greeting."""
+    return f"Привет, {name}! Добро пожаловать в Git."
+
+
 if __name__ == "__main__":
     print("Hello, Git!")
     print(greet("Мир"))
     print(goodbye("Мир"))
-    print(f"Символов в строке 'Git и GitHub': {count_characters('Git и GitHub')}")
+    print(f"Символов в строке 'Git and GitHub': {count_characters('Git and GitHub')}")
