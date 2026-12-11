@@ -1,7 +1,4 @@
-# my-first-project — учебный проект курса
 
-Практикум «Git + GitHub в VS Code без командной строки»: всё делается
-кнопками Source Control, вкладками Issues и Projects на GitHub.
 
 ## Файлы
 | Файл | Что это | Модуль курса |
